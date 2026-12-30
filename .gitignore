@@ -1,0 +1,14 @@
+/.venv/
+/data/
+/weights/
+/results/
+/outputs/
+/vae/outputs/
+/diffusion/outputs/
+/wandb/
+/vae/wandb/
+/diffusion/wandb/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.tmp.npz

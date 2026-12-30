@@ -1,0 +1,20 @@
+defaults:
+  - model: convnext_isotropic_base
+  - training: ilsvrc
+  - transforms: ilsvrc
+  - data: ilsvrc
+  - _self_
+
+dataset: imagenet
+
+model:
+  intermediate_layers: [-1]
+  input_dim: 768
+  feature_stats: ../weights/stats/imagenet/dino_features.safetensors
+  latent_channels: 8
+  shape: [16, 16]
+  beta: 0.01
+
+objective: VAE
+name: ${model.name}_${objective}_beta${model.beta}
+experiment_path: ../outputs/vae/imagenet

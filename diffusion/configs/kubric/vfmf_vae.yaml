@@ -1,0 +1,12 @@
+defaults:
+  - model: vfmf_latent
+  - vae: convnext_base
+  - training: kubric
+  - transforms: kubric
+  - recipe: variable_length
+  - data: movi_a
+  - _self_
+
+objective: CFM
+name: vfmf_kubric_vae_b
+experiment_path: ../outputs/diffusion/kubric

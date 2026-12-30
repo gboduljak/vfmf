@@ -1,0 +1,20 @@
+objective: VAE
+name: raw_convnext_isotropic_base(VAE, beta=0.01)
+
+model:
+  name: raw_convnext_isotropic_base
+  dinov2_variant: vitb14_reg
+  feature_stats: ../weights/stats/kubric/dino_features.safetensors
+  intermediate_layers: [2, 5, 8, 11]
+  patch_size: 14
+  input_dim: 3072
+  depth: 18
+  dim: 768
+  latent_channels: 16
+  drop_path_rate: 0
+  layer_scale_init_value: 0
+  shape: [16, 16]
+  beta: 0.01
+
+ckpt_path: ../weights/vae/kubric/convnext_b_beta0.01.safetensors
+latent_dist_stats_path: ../weights/stats/kubric/vae_latents.safetensors

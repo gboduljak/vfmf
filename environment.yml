@@ -1,0 +1,10 @@
+name: vfmf
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13.5
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - -r environment/requirements.lock.txt

@@ -1,0 +1,12 @@
+defaults:
+  - model: vfmf_latent
+  - vae: convnext_large
+  - training: cityscapes
+  - transforms: cityscapes
+  - recipe: variable_length
+  - data: cityscapes
+  - _self_
+
+objective: CFM
+name: vfmf_cityscapes_vae_l
+experiment_path: ../outputs/diffusion/cityscapes

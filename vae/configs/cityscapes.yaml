@@ -1,0 +1,17 @@
+defaults:
+  - model: convnext_isotropic_large
+  - training: cityscapes
+  - transforms: cityscapes
+  - data: cityscapes
+  - _self_
+
+dataset: cityscapes
+
+model:
+  feature_stats: "../weights/stats/cityscapes/dino_features.safetensors"
+  shape: [16, 32]
+  beta: 0.01
+
+objective: VAE
+name: ${model.name}_${objective}_beta${model.beta}
+experiment_path: ../outputs/vae/cityscapes

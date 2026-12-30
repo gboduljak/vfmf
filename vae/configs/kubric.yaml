@@ -1,0 +1,17 @@
+defaults:
+  - model: convnext_isotropic_base
+  - training: movi_a
+  - transforms: movi_a
+  - data: movi_a
+  - _self_
+
+dataset: kubric
+
+model:
+  feature_stats: "../weights/stats/kubric/dino_features.safetensors"
+  shape: [16, 16]
+  beta: 0.01
+
+objective: VAE
+name: ${model.name}_${objective}_beta${model.beta}
+experiment_path: ../outputs/vae/kubric
