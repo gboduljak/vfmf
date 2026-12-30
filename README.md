@@ -13,6 +13,10 @@
   <span><a href="https://www.robots.ox.ac.uk/~vgg/">VGG, University of Oxford</a></span>
 </div>
 
+<div align="center">
+  New in v2.0.0: see the <a href="./CHANGELOG.md">changelog</a>
+</div>
+
 <br/>
 
 <div align="center">
